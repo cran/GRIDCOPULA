@@ -60,12 +60,11 @@ contour_grid <- function(gc, FUN='d.grid', color.name="none",
         f.indep <- outer(X=x1, Y=x2, 'normal.multiplication',
                          parameters=c(x1.media, x2.media, x1.desv, x2.desv))
       } else {
-        x1.bw <- density(mg$X[,1])$bw
-        x2.bw <- density(mg$X[,2])$bw
-        x1 <- qkden(p=u1, kerncentres=mg$X[,1], bw=x1.bw)
-        x2 <- qkden(p=u2, kerncentres=mg$X[,2], bw=x2.bw)
-        f.indep <- outer(X=x1, Y=x2, kernel.multiplication,
-                         parameters=list(mg$X[,1], mg$X[,2], x1.bw, x2.bw))
+        f.x <- kde1d(x=mg$X[,1])
+        f.y <- kde1d(x=mg$X[,2])
+        x1 <- qkde1d(p=u1, f.x)
+        x2 <- qkde1d(p=u2, f.y)
+        f.indep <- outer(X=x1, Y=x2, kernel.multiplication)
       }
     }
   }

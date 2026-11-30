@@ -21,7 +21,7 @@ importFrom("grDevices", "cm.colors", "gray", "heat.colors", "rainbow",
                "terrain.colors", "topo.colors")
 importFrom("graphics", "abline", "axis", "contour", "filled.contour",
                "image", "mtext", "persp")
-importFrom(evmix,dkden,qkden)
+import(kde1d)
 importFrom("stats", "dnorm", "pnorm", "runif")
     importFrom("graphics", "points")
     importFrom("stats", "density", "ecdf", "integrate", "qnorm", "sd")

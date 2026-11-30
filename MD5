@@ -1,5 +1,5 @@
-a43526ad816a34f2392f4b56f8167596 *DESCRIPTION
-d097474331363c0387de60b196542a4f *NAMESPACE
+0d18d40c27a00e9582f5b9cb7dc65c33 *DESCRIPTION
+41c260ba365e529b7ac2bc30dbfe8a32 *NAMESPACE
 9277fb00d01ed308e7d34fda6d8cf00a *R/aic_grid.R
 648edd2528374991ec317fd9eac7ebe6 *R/alpha_logis.R
 f1a4c1de2e34e50387ad29468eb62205 *R/bic_grid.R
@@ -10,16 +10,16 @@ a85d2b4c5d8c0d5c01b3ad6c9be39558 *R/calculate_lsq2.R
 5d863858be410d27ecdc1bd3c54964e3 *R/calculate_ml.R
 67241ef1b69d7fd123f544bab3455e74 *R/calculate_pml.R
 507d972e77ad8e4cb92d1a02aa5a9686 *R/cdf_grid.R
-42b29315e81cafa02c0f0a304f71e70b *R/contour_grid.R
+6799c0c09e56148fa2651fd6e37509d6 *R/contour_grid.R
 f32578fab382969ed78cc06f6fb35d78 *R/contour_image_grid.R
 d6204fb230c605271aaadea4d80b3ebb *R/count_grid.R
 0bfbbc6cef7ff3f92d2be47d0ead928c *R/d_grid.R
 8607f469aad579c29e99b9e390aff3b9 *R/data_grid.R
 1fae0c2f7f7ca7120a8d3431c00e395d *R/equalities_grid.R
-d930893537512690ccb33dd92df4aae8 *R/estimate_gridCopula.R
+232d5cebca77f7144be82a48eb59540c *R/estimate_gridCopula.R
 31719c8d81bab1ff7844cabe9f18e7b7 *R/gini_grid.R
 ecba1fb1441f543c64833fa2dbc35c10 *R/image_color_grid.R
-5fc8ca07f10ab8e4dcc408d1b85f3bb5 *R/kernel_multiplication.R
+e9124ed4d33be2dd80c5baf25686ab7f *R/kernel_multiplication.R
 34bbac964cfbc4bdbf070c25e75ed5ed *R/ll_grid.R
 06ecff80765805a521ff3c3eb376b275 *R/measures_grid.R
 07699a36b0a66ee09264d88a8dbfae55 *R/mi_grid.R

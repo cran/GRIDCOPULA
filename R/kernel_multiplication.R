@@ -7,9 +7,9 @@
 #' @examples
 
 
-kernel.multiplication <- function(x, y, parameters) {
-  f.x <- dkden(x=x, kerncentres=parameters[[1]], bw=parameters[[3]])
-  f.y <- dkden(x=y, kerncentres=parameters[[2]], bw=parameters[[4]])
-  value <- f.x * f.y
+kernel.multiplication <- function(x, y) {
+  f.x <- kde1d(x=x)
+  f.y <- kde1d(x=y)
+  value <- dkde1d(x,f.x) * dkde1d(y,f.y)
   return(value)
 }
